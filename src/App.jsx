@@ -31,8 +31,8 @@ const Portfolio = () => {
         <section className="mt-8">
           <h2 className="text-xl font-semibold">About</h2>
           <p className="text-gray-400 mt-2 text-pretty">
-            I&apos;m Arnab Parua. I&apos;ve done my Bachelor&apos;s Degree in Computer Application. I build and
-            maintain
+            I&apos;m Arnab Parua. I&apos;ve done my Bachelor&apos;s Degree in
+            Computer Application. I build and maintain
             <span className="text-blue-400"> web applications</span>,{" "}
             <span className="text-blue-400">SaaS platforms</span>, and {""}
             <span className="text-blue-400">realworld projects</span>. Some of
@@ -110,7 +110,7 @@ const Portfolio = () => {
               A realtime communication platform using WebSockets.
             </p>
             <a
-              href="https://www.talks.itsarnab.site"
+              href="https://talks.itsarnab.online"
               className="mt-2 inline-flex items-center text-blue-400 hover:text-blue-300"
             >
               <FaGlobe className="mr-2" />
@@ -125,7 +125,7 @@ const Portfolio = () => {
               A blog for pet lovers and who help them to find their pets.
             </p>
             <a
-              href="https://pets-blog.itsarnab.site"
+              href="https://pets-blog.itsarnab.online"
               className="mt-2 inline-flex items-center text-blue-400 hover:text-blue-300"
             >
               <FaGlobe className="mr-2" />
@@ -140,7 +140,7 @@ const Portfolio = () => {
               A note-taking application with AI features.
             </p>
             <a
-              href="https://ainotes.itsarnab.site"
+              href="https://ainotes.itsarnab.online"
               className="mt-2 inline-flex items-center text-blue-400 hover:text-blue-300"
             >
               <FaGlobe className="mr-2" />

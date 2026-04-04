@@ -1,11 +1,5 @@
-import {
-  FaGithub,
-  FaLinkedin,
-  FaYoutube,
-  FaGlobe,
-  FaInstagram,
-} from "react-icons/fa";
-import { FaDiscord, FaXTwitter } from "react-icons/fa6";
+import { FaGithub, FaLinkedin, FaGlobe, FaInstagram } from "react-icons/fa";
+import { FaBluesky, FaDiscord, FaXTwitter } from "react-icons/fa6";
 const Portfolio = () => {
   return (
     <div className="bg-black text-white min-h-screen p-8 font-sans relative">
@@ -21,8 +15,8 @@ const Portfolio = () => {
             </p>
           </div>
           <img
-            src="aimage.webp"
-            alt="Profile"
+            src="aaimage.jpg"
+            alt="Profile Image"
             className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-full border-2 border-gray-500"
           />
         </header>
@@ -74,8 +68,9 @@ const Portfolio = () => {
               "MySQL",
               "Docker",
               "Java",
-              "c",
               "AWS",
+              "Python",
+              "GEN AI",
             ].map((skill) => (
               <span
                 key={skill}
@@ -183,10 +178,10 @@ const Portfolio = () => {
           <FaXTwitter />
         </a>
         <a
-          href="https://youtube.com/yourchannel"
+          href="https://bsky.app/profile/itzarnab.bsky.social"
           className="text-white text-xl hover:text-gray-400"
         >
-          <FaYoutube />
+          <FaBluesky />
         </a>
       </div>
 
@@ -244,7 +239,7 @@ const Portfolio = () => {
           </div>
           <p className="text-[9px] md:text-sm">
             Copyright © {new Date().getFullYear()} - All right reserved to
-            @snippetarnab{" "}
+            @itsarnab{" "}
           </p>
         </aside>
       </footer>

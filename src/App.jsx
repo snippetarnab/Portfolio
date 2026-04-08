@@ -1,5 +1,7 @@
 import { FaGithub, FaLinkedin, FaGlobe, FaInstagram } from "react-icons/fa";
 import { FaBluesky, FaDiscord, FaXTwitter } from "react-icons/fa6";
+import CertificateViewer from "./CertificateViewer.jsx";
+import { FileText } from "lucide-react";
 const Portfolio = () => {
   return (
     <div className="bg-black text-white min-h-screen p-8 font-sans relative">
@@ -20,7 +22,6 @@ const Portfolio = () => {
             className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-full border-2 border-gray-500"
           />
         </header>
-
         {/* ABOUT SECTION */}
         <section className="mt-8">
           <h2 className="text-xl font-semibold">About</h2>
@@ -37,7 +38,6 @@ const Portfolio = () => {
           </p>
         </section>
         {/* Work Experience */}
-
         {/* Education */}
         <section className="mt-8">
           <h2 className="text-xl font-semibold">Education</h2>
@@ -66,6 +66,7 @@ const Portfolio = () => {
               "MongoDB",
               "PostgreSQL",
               "MySQL",
+              "Redis",
               "Docker",
               "Java",
               "AWS",
@@ -81,6 +82,70 @@ const Portfolio = () => {
             ))}
           </div>
         </section>
+        {/* certificates */}
+
+        <section className="mt-8">
+          <h2 className="text-xl font-semibold">Certificates</h2>
+
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {[
+              {
+                name: "Fullstack Developer",
+                issuer: "Udemy",
+                logo: "https://logo.svgcdn.com/logos/udemy-icon.svg",
+                link: "https://drive.google.com/file/d/1JA2I6NgkgW0yU9lk5VTri3S7OWdzCc7P/preview?usp=drive_link",
+              },
+              {
+                name: "Cloud Essentials",
+                issuer: "Cognitive Class",
+                logo: "https://logo.svgcdn.com/logos/ibm.svg",
+                link: "https://drive.google.com/file/d/1P_3-3AL0HkHB07qGPE-Jg0l7xwkYRZqh/preview?usp=drive_link",
+              },
+              {
+                name: "AWS Cloud",
+                issuer: "Infosys",
+                logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+                link: "https://drive.google.com/file/d/16C52fyZIFUwIwbV_eQBfwUV5bXOkHiXv/preview?usp=sharing",
+              },
+            ].map((cert) => (
+              <CertificateViewer
+                key={cert.name}
+                title={cert.name}
+                pdfUrl={cert.link}
+              >
+                {/* FULL CARD CLICKABLE */}
+                <div className="bg-base-200 rounded-2xl p-5 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300">
+                  <div className="flex items-center gap-3">
+                    {/* Logo */}
+                    <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                      <img
+                        src={cert.logo}
+                        alt=""
+                        className="w-6 h-6 font-semibold group-hover:text-primary transition"
+                      />
+                    </div>
+
+                    {/* Text */}
+                    <div>
+                      <h3 className="font-semibold group-hover:text-primary transition ">
+                        {cert.name}
+                      </h3>
+                      <p className="text-xs opacity-60 font-semibold group-hover:text-primary transition">
+                        {cert.issuer}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Hint (optional but VERY GOOD UX) */}
+                  <p className="text-xs mt-3 opacity-50">
+                    Click to view certificate →
+                  </p>
+                </div>
+              </CertificateViewer>
+            ))}
+          </div>
+        </section>
+        {/* certificates */}
         {/* Project section */}
         <div className="mt-8 text-center">
           <button className="bg-white text-black px-6 py-2 rounded-lg hover:bg-gray-300 sm:px-6">

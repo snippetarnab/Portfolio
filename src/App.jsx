@@ -62,6 +62,7 @@ const Portfolio = () => {
               "React",
               "Node.js",
               "Express",
+              "TypeScript",
               "Next.js",
               "MongoDB",
               "PostgreSQL",
@@ -92,13 +93,13 @@ const Portfolio = () => {
               {
                 name: "Fullstack Developer",
                 issuer: "Udemy",
-                logo: "https://logo.svgcdn.com/logos/udemy-icon.svg",
+                logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Udemy_logo.svg/1280px-Udemy_logo.svg.png?_=20210716114915",
                 link: "https://drive.google.com/file/d/1JA2I6NgkgW0yU9lk5VTri3S7OWdzCc7P/preview?usp=drive_link",
               },
               {
                 name: "Cloud Essentials",
                 issuer: "Cognitive Class",
-                logo: "https://logo.svgcdn.com/logos/ibm.svg",
+                logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/1920px-IBM_logo.svg.png?_=20260503013247",
                 link: "https://drive.google.com/file/d/1P_3-3AL0HkHB07qGPE-Jg0l7xwkYRZqh/preview?usp=drive_link",
               },
               {
@@ -115,19 +116,19 @@ const Portfolio = () => {
               >
                 {/* FULL CARD CLICKABLE */}
                 <div className="bg-base-200 rounded-2xl p-5 shadow-md hover:shadow-xl hover:scale-[1.02] transition duration-300">
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-3 min-h-[56px]">
                     {/* Logo */}
-                    <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                    <div className="w-12 h-12 min-w-12 bg-white rounded-xl flex items-center justify-center overflow-hidden p-2 shadow-sm">
                       <img
                         src={cert.logo}
                         alt=""
-                        className="w-6 h-6 font-semibold group-hover:text-primary transition"
+                        className="w-full h-full object-contain"
                       />
                     </div>
 
                     {/* Text */}
-                    <div>
-                      <h3 className="font-semibold group-hover:text-primary transition ">
+                    <div className="min-w-0">
+                      <h3 className="font-semibold group-hover:text-primary transition truncate">
                         {cert.name}
                       </h3>
                       <p className="text-xs opacity-60 font-semibold group-hover:text-primary transition">

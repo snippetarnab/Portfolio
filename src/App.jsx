@@ -208,6 +208,22 @@ const Portfolio = () => {
               Website
             </a>
           </div>
+          {/* local spot */}
+          <div className="bg-gray-800 p-4 rounded-lg shadow-lg">
+            <img src="localspot.png" alt="Type Arena" className="rounded-lg" />
+            <h3 className="text-xl font-bold mt-2">Local Spot</h3>
+            <p className="text-gray-400">Aug 2026</p>
+            <p className="text-gray-300 mt-2">
+              Finding hidden places to visit and explore in your local area.
+            </p>
+            <a
+              href="https://localspot.itsarnab.online"
+              className="mt-2 inline-flex items-center text-blue-400 hover:text-blue-300"
+            >
+              <FaGlobe className="mr-2" />
+              Website
+            </a>
+          </div>
         </div>
       </div>
       {/* Contact section */}

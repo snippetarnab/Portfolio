@@ -201,7 +201,7 @@ const Portfolio = () => {
               A note-taking application with AI features.
             </p>
             <a
-              href="https://ainotes.itsarnab.online"
+              href="https://inotes.itsarnab.online"
               className="mt-2 inline-flex items-center text-blue-400 hover:text-blue-300"
             >
               <FaGlobe className="mr-2" />

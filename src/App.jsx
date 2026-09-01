@@ -164,7 +164,7 @@ const Portfolio = () => {
           <div className="bg-gray-800 p-4 rounded-lg shadow-lg">
             <img src="talks.webp" alt="Codefront" className="rounded-lg" />
             <h3 className="text-xl font-bold mt-2">Talks</h3>
-            <p className="text-gray-400">Feb 2025 - Present</p>
+
             <p className="text-gray-300 mt-2">
               A realtime communication platform using WebSockets.
             </p>
@@ -179,7 +179,7 @@ const Portfolio = () => {
           <div className="bg-gray-800 p-4 rounded-lg shadow-lg">
             <img src="pets-blog.webp" alt="Type Arena" className="rounded-lg" />
             <h3 className="text-xl font-bold mt-2">Pets-blog</h3>
-            <p className="text-gray-400">Oct 2024 - Dec 2024</p>
+
             <p className="text-gray-300 mt-2">
               A blog for pet lovers and who help them to find their pets.
             </p>
@@ -194,7 +194,7 @@ const Portfolio = () => {
           <div className="bg-gray-800 p-4 rounded-lg shadow-lg">
             <img src="ai-notes.png" alt="Type Arena" className="rounded-lg" />
             <h3 className="text-xl font-bold mt-2">AI Notes</h3>
-            <p className="text-gray-400">feb 2025 - Mar 2025</p>
+
             <p className="text-gray-300 mt-2">
               A note-taking application with AI features.
             </p>
@@ -210,7 +210,7 @@ const Portfolio = () => {
           <div className="bg-gray-800 p-4 rounded-lg shadow-lg">
             <img src="localspot.png" alt="Type Arena" className="rounded-lg" />
             <h3 className="text-xl font-bold mt-2">Local Spot</h3>
-            <p className="text-gray-400">Aug 2026</p>
+
             <p className="text-gray-300 mt-2">
               Finding hidden places to visit and explore in your local area.
             </p>

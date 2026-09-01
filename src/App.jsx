@@ -12,12 +12,12 @@ const Portfolio = () => {
               Hi, I&apos;m Arnab <span className="ml-2 animate-wave">👋</span>
             </h1>
             <p className="text-gray-400 mt-2 text-lg max-w-xl text-balance md:text-pretty">
-              Aspiring software developer who enjoys building web applications
-              and Solving the real world problems.
+              Building AI powered applications with a focus on performance,
+              scalability, and user experience.
             </p>
           </div>
           <img
-            src="aaimage.jpg"
+            src="https://res.cloudinary.com/dh4clwnry/image/upload/f_auto,q_auto/v1788241029/aa_oojj6q.jpg"
             alt="Profile Image"
             className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-full border-2 border-gray-500"
           />
@@ -26,9 +26,9 @@ const Portfolio = () => {
         <section className="mt-8">
           <h2 className="text-xl font-semibold">About</h2>
           <p className="text-gray-400 mt-2 text-pretty">
-            I&apos;m Arnab Parua. I&apos;ve done my Bachelor&apos;s Degree in
-            Computer Application. I build and maintain
-            <span className="text-blue-400"> web applications</span>,{" "}
+            I&apos;m a tech enthusiast. I&apos;ve done my Bachelor&apos;s Degree
+            in Computer Application. I build and maintain{" "}
+            <span className="text-blue-400">AI powered applications</span>,{" "}
             <span className="text-blue-400">SaaS platforms</span>, and {""}
             <span className="text-blue-400">realworld projects</span>. Some of
             my projects include
@@ -55,24 +55,22 @@ const Portfolio = () => {
           <h2 className="text-xl font-semibold">Skills</h2>
           <div className="mt-4 flex flex-wrap gap-2 ">
             {[
-              "HTML",
-              "CSS",
-              "Tailwind",
+              "Python",
               "JavaScript",
+              "TypeScript",
+              "GEN AI",
               "React",
               "Node.js",
               "Express",
-              "TypeScript",
               "Next.js",
+              "Pandas",
               "MongoDB",
               "PostgreSQL",
               "MySQL",
               "Redis",
               "Docker",
-              "Java",
               "AWS",
-              "Python",
-              "GEN AI",
+              "Supabase",
             ].map((skill) => (
               <span
                 key={skill}

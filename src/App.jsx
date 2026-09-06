@@ -8,8 +8,8 @@ const Portfolio = () => {
       <div className="max-w-3xl mx-auto">
         <header className="flex items-center justify-between text-left ">
           <div>
-            <h1 className="text-[22px] md:text-5xl font-extrabold flex items-center">
-              Hi, I&apos;m Arnab <span className="ml-2 animate-wave">👋</span>
+            <h1 className="text-[22px] md:text-5xl font-mono font-bold flex items-center">
+              I&apos;m Arnab Parua
             </h1>
             <p className="text-gray-400 mt-2 text-lg max-w-xl text-balance md:text-pretty">
               Building AI powered applications with a focus on performance,

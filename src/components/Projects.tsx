@@ -21,7 +21,7 @@ export default function Projects() {
               <img
                 src={p.image}
                 alt={`${p.name} project preview`}
-                className="aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                className="aspect-[16/10] w-full object-contain"
               />
             </a>
             <div className="p-4">
